@@ -1,0 +1,29 @@
+# Dependencies & virtual environments
+node_modules
+**/node_modules
+backend/.venv
+.venv
+
+# Build artifacts
+dist
+**/dist
+backend/static
+
+# Environment & secrets
+.env
+**/.env
+.env.*
+!.env.example
+
+# Python caches
+__pycache__
+**/__pycache__
+*.py[cod]
+.pytest_cache
+**/.pytest_cache
+
+# Git & OS
+.git
+.gitignore
+.DS_Store
+Thumbs.db
